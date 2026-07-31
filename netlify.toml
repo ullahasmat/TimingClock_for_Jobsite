@@ -1,0 +1,11 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Vite produces a single-page app: the server only ever has index.html, and the
+# client-side router resolves the path once React is running. Without this rule
+# Netlify looks for a real file at /login and returns its 404 page instead.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
