@@ -5,8 +5,28 @@ import { useAuth } from '../context/AuthContext'
 
 const ROLE_LABELS = { employee: 'Employee', hr: 'HR' }
 
+// Supabase sends a 6-digit code by default, but the length is a project setting and can
+// be as short as 4. Accept the whole range rather than hard-coding one length, so the
+// form never rejects a code the email actually contains.
+const CODE_PATTERN = /^\d{4,10}$/
+
+// supabase-js falls back to JSON.stringify when an error response carries no message, so
+// a bare server failure surfaces as the literal string "{}" — which tells the person
+// nothing and looks like a bug in the form. Anything unreadable gets pointed at the logs.
+function readableAuthError(raw) {
+  const message = typeof raw === 'string' ? raw.trim() : ''
+  if (!message || message === '{}') {
+    return 'The server rejected the request without saying why. Check the Supabase auth logs (Dashboard → Logs → Auth) for the matching entry.'
+  }
+  if (/database error/i.test(message)) {
+    return `${message}. This is a database-side failure, not a problem with what you typed — check the Supabase auth logs.`
+  }
+  return message
+}
+
 export default function Signup() {
-  const { session, profile, signUp, lookupInviteCode, loading } = useAuth()
+  const { session, profile, signUp, verifySignupCode, resendSignupCode, lookupInviteCode, loading } =
+    useAuth()
   const navigate = useNavigate()
   const [searchParams] = useSearchParams()
 
@@ -23,6 +43,9 @@ export default function Signup() {
   const [password, setPassword] = useState('')
   const [status, setStatus] = useState('idle')
   const [error, setError] = useState(null)
+  const [code, setCode] = useState('')
+  const [verifying, setVerifying] = useState(false)
+  const [resendState, setResendState] = useState('idle') // idle | sending | sent
 
   // Resolve the code as it's typed so the person sees which business they're joining
   // before they commit — and so a typo is caught here rather than inside the trigger.
@@ -75,15 +98,74 @@ export default function Signup() {
       inviteCode: joining ? inviteCode.trim() : null,
     })
     if (signUpError) {
-      setError(signUpError.message)
+      setError(readableAuthError(signUpError.message))
       setStatus('idle')
       return
     }
+    // With "Confirm email" off — the configuration this app expects — Supabase returns a
+    // session right here and nobody ever sees the code step. That's deliberate: the invite
+    // code is the real gate on joining a business, and the built-in mailer can't reliably
+    // deliver to anyone outside the project team anyway. The code step below is the
+    // fallback for projects that do turn confirmation on.
     if (data.session) {
       navigate('/app')
       return
     }
     setStatus('confirm')
+  }
+
+  async function handleVerify(e) {
+    e.preventDefault()
+    setError(null)
+
+    const token = code.trim()
+    if (!CODE_PATTERN.test(token)) {
+      setError('Enter the numeric code from the email — digits only.')
+      return
+    }
+
+    setVerifying(true)
+    const { error: verifyError } = await verifySignupCode(email, token)
+    setVerifying(false)
+    if (verifyError) {
+      setError(
+        verifyError.message?.toLowerCase().includes('expired')
+          ? 'That code has expired. Send a new one and try again.'
+          : "That code isn't right. Check the email and try again."
+      )
+      return
+    }
+
+    // Verification signs the person in, so hand off to the role router rather than
+    // sending them back to a login form they no longer need.
+    navigate('/app')
+  }
+
+  // Supabase reports a refused resend as an ordinary error, and the raw message is easy to
+  // mistake for "nothing happened" — the rate limit in particular, which is hit constantly
+  // because the built-in mailer only allows a couple of messages an hour per project.
+  async function handleResend() {
+    setError(null)
+    setResendState('sending')
+    const { error: resendError } = await resendSignupCode(email)
+    if (resendError) {
+      const raw = resendError.message ?? ''
+      const seconds = raw.match(/after (\d+) seconds/)?.[1]
+      if (seconds) {
+        setError(`Too soon — wait ${seconds} more seconds before asking for another code.`)
+      } else if (/rate limit/i.test(raw)) {
+        setError(
+          'The project has sent its hourly limit of emails. Wait an hour, or set up custom SMTP in Supabase so sending is not throttled.'
+        )
+      } else if (/already (been )?(confirmed|registered)/i.test(raw)) {
+        setError('This address is already confirmed — sign in instead, no code needed.')
+      } else {
+        setError(readableAuthError(raw))
+      }
+      setResendState('idle')
+      return
+    }
+    setResendState('sent')
   }
 
   return (
@@ -103,9 +185,62 @@ export default function Signup() {
 
         <div className="card p-6">
           {status === 'confirm' ? (
-            <p className="rounded-lg bg-accent-50 px-3 py-3 text-sm text-accent-800 dark:bg-accent-900/30 dark:text-accent-300">
-              Check {email} for a confirmation link. Once you confirm, you can sign in.
-            </p>
+            <form onSubmit={handleVerify} className="space-y-4">
+              <p className="rounded-lg bg-accent-50 px-3 py-3 text-sm text-accent-800 dark:bg-accent-900/30 dark:text-accent-300">
+                We sent a confirmation code to <span className="font-medium">{email}</span>. Enter it
+                below to finish setting up your account.
+              </p>
+
+              <div>
+                <label className="label" htmlFor="code">
+                  Confirmation code
+                </label>
+                <input
+                  id="code"
+                  type="text"
+                  required
+                  inputMode="numeric"
+                  autoComplete="one-time-code"
+                  autoFocus
+                  maxLength={10}
+                  className="input text-center font-mono text-lg tracking-[0.4em]"
+                  placeholder="000000"
+                  value={code}
+                  onChange={(e) => setCode(e.target.value.replace(/\D/g, ''))}
+                />
+                <p className="mt-1 text-xs text-gray-400">
+                  Digits only — paste it straight from the email.
+                </p>
+              </div>
+
+              {error && (
+                <p className="rounded-lg bg-red-50 px-3 py-2 text-sm text-red-700 dark:bg-red-950/40 dark:text-red-400">
+                  {error}
+                </p>
+              )}
+
+              <button type="submit" disabled={verifying} className="btn-primary w-full">
+                {verifying ? 'Confirming…' : 'Confirm and continue'}
+              </button>
+
+              <p className="text-center text-xs text-gray-400">
+                {resendState === 'sent' ? (
+                  <>New code sent — check {email} again.</>
+                ) : (
+                  <>
+                    Didn't get it?{' '}
+                    <button
+                      type="button"
+                      onClick={handleResend}
+                      disabled={resendState === 'sending'}
+                      className="font-medium text-accent-600 hover:underline disabled:opacity-60"
+                    >
+                      {resendState === 'sending' ? 'Sending…' : 'Send a new code'}
+                    </button>
+                  </>
+                )}
+              </p>
+            </form>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-4">
               <div className="grid grid-cols-2 gap-1 rounded-lg bg-gray-100 p-1 dark:bg-gray-800">

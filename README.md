@@ -85,9 +85,11 @@ when neither is supplied. Without that, someone who mistyped their code would si
 HR of a private business named after their own email address, which looks like a successful signup
 and is very hard to notice.
 
-**Onboarding sends no email at all**, which is the point — Supabase's built-in mail service only
-reliably delivers to your own project team members and is rate-limited to a couple of messages an
-hour, so anything email-based fails for real employees until you configure custom SMTP.
+**Handing out a code sends no email at all**, which is the point — Supabase's built-in mail service
+only reliably delivers to your own project team members and is rate-limited to a couple of messages
+an hour, so anything email-based fails for real employees until you configure custom SMTP. Signup
+sends no email either, provided you turn off email confirmation as described below — which means
+onboarding never touches email at all.
 
 Three properties worth knowing, all enforced in the database rather than the UI:
 
@@ -99,6 +101,35 @@ Three properties worth knowing, all enforced in the database rather than the UI:
 - **A code grants only what was written on it.** It's a bearer secret, so treat it like a password:
   10 characters from a 31-character alphabet via `gen_random_bytes` (not `random()`), single use,
   and revocable from the Team page until someone redeems it.
+
+### Required: turn off email confirmation
+
+Under **Authentication → Providers → Email**, uncheck **Confirm email**. Signup then returns a
+session immediately and the app signs the person straight in.
+
+This is a deliberate choice, not a shortcut. Email verification would add nothing here — the
+invitation code is what actually gates joining a business, and `org_id` and `role` are read off
+the invitation row in the database, never from the email address or from signup metadata. Against
+that, requiring confirmation makes signup depend on Supabase's built-in mailer, which delivers
+reliably only to your own project team members and caps out at a couple of messages an hour. Real
+employees would simply never receive the mail.
+
+Two things to know if you turn confirmation back on:
+
+- **The emailed link is a dead end.** It redirects to the project's **Site URL**, `localhost:3000`
+  on a fresh project, so anyone confirming from the deployed site lands on nothing. (The account is
+  still confirmed — verification happens on Supabase's side *before* the redirect.) Signup
+  therefore falls back to a **code** step that calls `verifyOtp`, which works from any origin.
+- **The stock template contains no code.** Add `{{ .Token }}` under **Authentication → Email
+  Templates → Confirm signup**, or the code step has nothing to verify:
+
+  ```html
+  <p style="font-size:24px;letter-spacing:4px"><strong>{{ .Token }}</strong></p>
+  ```
+
+  Length comes from **OTP length** in the same Email provider settings; the form accepts 4–10
+  digits, so any setting works unchanged. You'll also want custom SMTP, or the rate limit above
+  applies. Set **Site URL** to the deployed origin either way — password resets still use a link.
 
 ### Optional: emailed invitations
 

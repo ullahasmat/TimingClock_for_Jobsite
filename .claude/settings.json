@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s https://timingclockbyasmat.netlify.app/assets/index-h_H-EM0w.js -o /private/tmp/claude-501/-Users-pjasmat-timeclock/5c34e57e-9b0c-4861-9a8e-e5f802d1c1ef/scratchpad/bundle.js)",
+      "Bash('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' --headless=new --disable-gpu --virtual-time-budget=9000 --enable-logging=stderr --v=0 --dump-dom https://timingclockbyasmat.netlify.app/)",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s -D- https://timingclockbyasmat.netlify.app/ -o /tmp/live_body.html -w '\\\\n')",
+      "Read(//tmp/**)",
+      "Bash(git -C /Users/pjasmat/timeclock rev-parse --is-inside-work-tree)",
+      "mcp__claude_ai_Netlify__netlify-project-services-reader",
+      "mcp__claude_ai_Netlify__netlify-user-services-reader",
+      "mcp__claude_ai_Netlify__netlify-project-services-updater",
+      "mcp__claude_ai_Netlify__netlify-deploy-services-updater"
+    ]
+  }
+}

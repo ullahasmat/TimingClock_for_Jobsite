@@ -1,0 +1,17 @@
+{
+  "id": "session-1785732830502",
+  "startedAt": "2026-08-03T04:53:50.502Z",
+  "cwd": "/Users/pjasmat/timeclock",
+  "context": {
+    "lastMatchedPatterns": [
+      "mem-vscode-zdotdir-breaks-npm-----0"
+    ]
+  },
+  "metrics": {
+    "edits": 16,
+    "commands": 0,
+    "tasks": 0,
+    "errors": 0
+  },
+  "updatedAt": "2026-08-03T05:54:58.761Z"
+}

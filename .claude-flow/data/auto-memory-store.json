@@ -1,0 +1,15 @@
+[
+  {
+    "id": "mem-vscode-zdotdir-breaks-npm-----0",
+    "key": "-",
+    "content": "name: vscode-zdotdir-breaks-npm\ndescription: \"VS Code terminals reported \\\"npm: command not found\\\" because the Java extension pack redirected ZDOTDIR away from ~/.zshrc\"\nmetadata: \n  node_type: memory\n  type: project\n  originSessionId: 5c34e57e-9b0c-4861-9a8e-e5f802d1c1ef\n  modified: 2026-07-31T17:14:06.821Z\n---\n\nOn 2026-07-31, `npm` failed with \"command not found\" in VS Code integrated terminals only (plain Terminal.app and fresh `zsh -l -i` worked fine). Cause: the \"Extension Pack for Java\" …",
+    "summary": "---",
+    "namespace": "vscode-zdotdir-breaks-npm",
+    "type": "semantic",
+    "metadata": {
+      "sourceFile": "/Users/pjasmat/.claude/projects/-Users-pjasmat-timeclock/memory/vscode-zdotdir-breaks-npm.md",
+      "bootstrapped": true
+    },
+    "createdAt": 1785732830510
+  }
+]

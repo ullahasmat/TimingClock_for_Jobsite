@@ -77,6 +77,20 @@ export function AuthProvider({ children }) {
     []
   )
 
+  // Confirms a brand-new account with the numeric code from the signup email instead of
+  // the emailed link. The link carries whatever Site URL the project is configured with —
+  // which is localhost on a fresh project — so it strands anyone signing up on the
+  // deployed site. A code typed here is origin-independent and works from anywhere.
+  // On success Supabase returns a session, so the person is signed in immediately.
+  const verifySignupCode = useCallback(async (email, token) => {
+    return supabase.auth.verifyOtp({ email, token, type: 'signup' })
+  }, [])
+
+  // Sends a fresh signup code — the previous one may have expired or never arrived.
+  const resendSignupCode = useCallback(async (email) => {
+    return supabase.auth.resend({ type: 'signup', email })
+  }, [])
+
   // Resolves a code to the business it joins, so signup can confirm before submitting.
   const lookupInviteCode = useCallback(async (code) => {
     const { data, error } = await supabase.rpc('check_invite_code', { code })
@@ -106,6 +120,8 @@ export function AuthProvider({ children }) {
     loading,
     signIn,
     signUp,
+    verifySignupCode,
+    resendSignupCode,
     lookupInviteCode,
     signOut,
     sendPasswordReset,

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "updatedAt": 1785732830514,
+  "nodeCount": 1,
+  "nodes": {
+    "mem-vscode-zdotdir-breaks-npm-----0": {
+      "id": "mem-vscode-zdotdir-breaks-npm-----0",
+      "category": "vscode-zdotdir-breaks-npm",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1785732830510
+    }
+  },
+  "edges": [],
+  "pageRanks": {
+    "mem-vscode-zdotdir-breaks-npm-----0": 1
+  }
+}
