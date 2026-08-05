@@ -3,6 +3,8 @@ import {
   IconAlertTriangle,
   IconChevronLeft,
   IconChevronRight,
+  IconEye,
+  IconEyeOff,
   IconMapPin,
   IconPencil,
   IconPlus,
@@ -18,15 +20,22 @@ import {
   formatHours,
   formatTime,
   formatWeekRange,
+  minutesToHours,
   punchMinutes,
   startOfWeek,
   weekdayIndex,
   WEEKDAY_LABELS,
 } from '../lib/time'
 
+const currency = (n) =>
+  n.toLocaleString(undefined, { style: 'currency', currency: 'USD', minimumFractionDigits: 2 })
+
 export default function Timecard() {
   const { profile } = useAuth()
   const [weekStart, setWeekStart] = useState(() => startOfWeek())
+  // Pay is hidden by default so a timecard can be opened on a shared or overlooked
+  // screen without putting the person's rate on display.
+  const [showPay, setShowPay] = useState(false)
   const [punches, setPunches] = useState([])
   const [sites, setSites] = useState([])
   const [requests, setRequests] = useState([])
@@ -125,6 +134,11 @@ export default function Timecard() {
   )
   const overtime = weekdayMinutes / 60 > 40
 
+  // Straight time on every hour worked this week — the same arithmetic HR's dashboard
+  // uses, so the two numbers never disagree. No overtime multiplier is applied.
+  const hourlyRate = Number(profile?.hourly_rate ?? 0)
+  const weeklyEarnings = minutesToHours(totalMinutes) * hourlyRate
+
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-start justify-between gap-3">
@@ -196,6 +210,46 @@ export default function Timecard() {
           </p>
           <p className="text-xs text-gray-500">{overtime ? 'Overtime this week' : 'Within 40 hours'}</p>
         </div>
+      </div>
+
+      <div className="card p-5">
+        <div className="flex items-start justify-between gap-3">
+          <p className="text-xs font-medium uppercase tracking-wide text-gray-400">Pay</p>
+          <button
+            type="button"
+            onClick={() => setShowPay((prev) => !prev)}
+            aria-pressed={showPay}
+            className="btn-secondary !px-2 !py-1 !text-xs"
+          >
+            {showPay ? <IconEyeOff size={14} /> : <IconEye size={14} />}
+            {showPay ? 'Hide' : 'Show'}
+          </button>
+        </div>
+
+        <p className="mt-1 text-2xl font-semibold tabular-nums">
+          {showPay ? currency(weeklyEarnings) : '••••••'}
+        </p>
+        <p className="text-xs text-gray-500">
+          {showPay ? (
+            <>
+              Earned this week · {formatHours(totalMinutes)} hrs ×{' '}
+              <span className="tabular-nums">{currency(hourlyRate)}</span>/hr
+            </>
+          ) : (
+            'Earned this week · rate hidden'
+          )}
+        </p>
+
+        {showPay && hourlyRate === 0 && (
+          <p className="mt-2 text-xs text-amber-600 dark:text-amber-500">
+            No hourly rate on file yet — ask HR to set yours.
+          </p>
+        )}
+        {showPay && hourlyRate > 0 && (
+          <p className="mt-2 text-xs text-gray-500">
+            Estimate before taxes and deductions. Overtime is not multiplied here.
+          </p>
+        )}
       </div>
 
       {loading ? (
