@@ -133,7 +133,12 @@ create table public.invitations (
   department text,
   role text not null default 'employee' check (role in ('employee', 'hr')),
   hourly_rate numeric(10, 2) not null default 0,
-  invited_by uuid references public.employees (id),
+  -- set null, not the default no-action: these audit pointers must never be the reason a
+  -- person can't be deleted. Deleting an auth user cascades to their employees row, and a
+  -- restricting reference here would abort that whole chain — which in practice means the
+  -- HR account, the one that creates invitations and edits punches, can never be removed.
+  -- The invitation itself survives; only the record of who sent it is lost.
+  invited_by uuid references public.employees (id) on delete set null,
   created_at timestamptz not null default now(),
   accepted_at timestamptz
 );
@@ -160,7 +165,7 @@ create table public.punches (
   out_address text,
   out_location_id uuid references public.locations (id) on delete set null,
   out_offsite boolean not null default false,
-  edited_by uuid references public.employees (id),
+  edited_by uuid references public.employees (id) on delete set null,
   edit_reason text,
   edited_at timestamptz,
   created_at timestamptz not null default now()
@@ -186,7 +191,7 @@ create table public.punch_corrections (
 
   status text not null default 'pending' check (status in ('pending', 'approved', 'declined')),
   review_note text,
-  reviewed_by uuid references public.employees (id),
+  reviewed_by uuid references public.employees (id) on delete set null,
   reviewed_at timestamptz,
 
   created_at timestamptz not null default now(),
