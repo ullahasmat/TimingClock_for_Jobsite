@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { IconCheck, IconCopy, IconTicket, IconTrash, IconUserPlus } from '@tabler/icons-react'
 import { useAuth } from '../context/AuthContext'
 import { supabase } from '../lib/supabaseClient'
 import { formatDateShort } from '../lib/time'
 
-const EMPTY_FORM = { email: '', name: '', department: '', role: 'employee', hourly_rate: '' }
+const EMPTY_FORM = { email: '', name: '', department: '', role: 'employee', hourly_rate: '', site_id: '' }
 const ROLE_LABELS = { employee: 'Employee', hr: 'HR' }
 
 function signupLink(code) {
@@ -35,6 +36,7 @@ export default function Team() {
   const { profile, organization } = useAuth()
   const [members, setMembers] = useState([])
   const [invitations, setInvitations] = useState([])
+  const [sites, setSites] = useState([])
   const [form, setForm] = useState(EMPTY_FORM)
   const [lastCreated, setLastCreated] = useState(null)
   const [loading, setLoading] = useState(true)
@@ -42,19 +44,25 @@ export default function Team() {
   const [error, setError] = useState(null)
 
   const loadData = useCallback(async () => {
-    const [{ data: memberRows, error: memberError }, { data: inviteRows, error: inviteError }] =
-      await Promise.all([
-        supabase.from('employees').select('*').order('name'),
-        supabase
-          .from('invitations')
-          .select('*')
-          .is('accepted_at', null)
-          .order('created_at', { ascending: false }),
-      ])
+    const [
+      { data: memberRows, error: memberError },
+      { data: inviteRows, error: inviteError },
+      { data: siteRows, error: siteError },
+    ] = await Promise.all([
+      supabase.from('employees').select('*').order('name'),
+      supabase
+        .from('invitations')
+        .select('*')
+        .is('accepted_at', null)
+        .order('created_at', { ascending: false }),
+      supabase.from('locations').select('*').eq('active', true).order('name'),
+    ])
     if (memberError) console.error(memberError)
     if (inviteError) console.error(inviteError)
+    if (siteError) console.error(siteError)
     setMembers(memberRows ?? [])
     setInvitations(inviteRows ?? [])
+    setSites(siteRows ?? [])
   }, [])
 
   useEffect(() => {
@@ -69,6 +77,12 @@ export default function Team() {
     e.preventDefault()
     setError(null)
     setLastCreated(null)
+
+    if (form.role === 'employee' && !form.site_id) {
+      setError('Select a job site before inviting an employee.')
+      return
+    }
+
     setSubmitting(true)
 
     const { data, error: insertError } = await supabase
@@ -80,6 +94,7 @@ export default function Team() {
         department: form.department.trim() || null,
         role: form.role,
         hourly_rate: Number(form.hourly_rate) || 0,
+        site_id: form.role === 'employee' ? form.site_id : null,
         invited_by: profile.id,
       })
       .select()
@@ -129,6 +144,20 @@ export default function Team() {
       setError(updateError.message)
       loadData()
     }
+  }
+
+  async function handleRemove(employeeId, name) {
+    const confirmed = window.confirm(
+      `Remove ${name}? This permanently deletes them and their punch history. This can't be undone.`
+    )
+    if (!confirmed) return
+
+    const { error: deleteError } = await supabase.from('employees').delete().eq('id', employeeId)
+    if (deleteError) {
+      setError(deleteError.message)
+      return
+    }
+    setMembers((prev) => prev.filter((m) => m.id !== employeeId))
   }
 
   if (loading) return <div className="text-sm text-gray-500">Loading your team…</div>
@@ -244,6 +273,37 @@ export default function Team() {
             </div>
           </div>
 
+          {form.role === 'employee' && (
+            <div className="sm:col-span-2">
+              <label className="label" htmlFor="inviteSite">
+                Job site
+              </label>
+              <select
+                id="inviteSite"
+                required
+                className="input"
+                value={form.site_id}
+                onChange={(e) => setForm({ ...form, site_id: e.target.value })}
+              >
+                <option value="">Select a job site…</option>
+                {sites.map((site) => (
+                  <option key={site.id} value={site.id}>
+                    {site.name}
+                  </option>
+                ))}
+              </select>
+              {sites.length === 0 && (
+                <p className="mt-1 text-xs text-gray-400">
+                  No job sites yet — add one on the{' '}
+                  <Link to="/sites" className="text-accent-600 hover:underline">
+                    Job sites
+                  </Link>{' '}
+                  page before inviting an employee.
+                </p>
+              )}
+            </div>
+          )}
+
           {error && (
             <p className="rounded-lg bg-red-50 px-3 py-2 text-sm text-red-700 sm:col-span-2 dark:bg-red-950/40 dark:text-red-400">
               {error}
@@ -303,12 +363,13 @@ export default function Team() {
       )}
 
       <div className="card overflow-x-auto">
-        <table className="w-full min-w-[560px] text-sm">
+        <table className="w-full min-w-[640px] text-sm">
           <thead>
             <tr className="border-b border-gray-200 text-left text-xs uppercase tracking-wide text-gray-400 dark:border-gray-800">
               <th className="px-4 py-3 font-medium">Member</th>
               <th className="px-3 py-3 font-medium">Role</th>
               <th className="px-4 py-3 text-right font-medium">Active</th>
+              <th className="px-4 py-3 text-right font-medium">Remove</th>
             </tr>
           </thead>
           <tbody>
@@ -343,6 +404,17 @@ export default function Team() {
                       disabled={isSelf}
                       onChange={(e) => handleActiveToggle(member.id, e.target.checked)}
                     />
+                  </td>
+                  <td className="px-4 py-3 text-right">
+                    <button
+                      type="button"
+                      onClick={() => handleRemove(member.id, member.name)}
+                      disabled={isSelf}
+                      title={isSelf ? "You can't remove yourself" : `Remove ${member.name}`}
+                      className="btn-secondary !px-2 !py-1.5 disabled:cursor-not-allowed disabled:opacity-40"
+                    >
+                      <IconTrash size={15} />
+                    </button>
                   </td>
                 </tr>
               )
