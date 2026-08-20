@@ -41,6 +41,7 @@ export default function Team() {
   const [lastCreated, setLastCreated] = useState(null)
   const [loading, setLoading] = useState(true)
   const [submitting, setSubmitting] = useState(false)
+  const [removingId, setRemovingId] = useState(null)
   const [error, setError] = useState(null)
 
   const loadData = useCallback(async () => {
@@ -152,12 +153,30 @@ export default function Team() {
     )
     if (!confirmed) return
 
-    const { error: deleteError } = await supabase.from('employees').delete().eq('id', employeeId)
-    if (deleteError) {
-      setError(deleteError.message)
+    // Goes through an edge function rather than deleting the row directly: removing the
+    // employees row alone leaves the login in auth.users behind, and only the service
+    // role can delete that.
+    setError(null)
+    setRemovingId(employeeId)
+    const { data, error: removeError } = await supabase.functions.invoke('remove-employee', {
+      body: { employee_id: employeeId },
+    })
+    setRemovingId(null)
+
+    // invoke() reports non-2xx as an error but keeps the body, which is where our
+    // message lives — the raw error is just "Edge Function returned a non-2xx status".
+    if (removeError || data?.error) {
+      let message = data?.error
+      if (!message && removeError?.context?.json) {
+        message = (await removeError.context.json().catch(() => null))?.error
+      }
+      setError(message || removeError?.message || 'Could not remove that person.')
       return
     }
-    setMembers((prev) => prev.filter((m) => m.id !== employeeId))
+
+    // Re-read rather than filtering local state, so a removal that didn't actually take
+    // can never look like it succeeded.
+    await loadData()
   }
 
   if (loading) return <div className="text-sm text-gray-500">Loading your team…</div>
@@ -409,7 +428,7 @@ export default function Team() {
                     <button
                       type="button"
                       onClick={() => handleRemove(member.id, member.name)}
-                      disabled={isSelf}
+                      disabled={isSelf || removingId === member.id}
                       title={isSelf ? "You can't remove yourself" : `Remove ${member.name}`}
                       className="btn-secondary !px-2 !py-1.5 disabled:cursor-not-allowed disabled:opacity-40"
                     >
