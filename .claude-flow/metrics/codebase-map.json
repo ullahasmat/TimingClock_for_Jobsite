@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-08-20T12:00:06.289Z",
+  "projectRoot": "/Users/pjasmat/timeclock",
+  "structure": {
+    "hasPackageJson": true,
+    "hasTsConfig": false,
+    "hasClaudeConfig": true,
+    "hasClaudeFlow": true
+  },
+  "scannedAt": 1787227206289
+}

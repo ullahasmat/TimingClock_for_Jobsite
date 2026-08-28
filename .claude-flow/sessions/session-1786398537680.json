@@ -1,0 +1,22 @@
+{
+  "id": "session-1786398537680",
+  "startedAt": "2026-08-10T21:48:57.681Z",
+  "cwd": "/Users/pjasmat/timeclock",
+  "context": {
+    "lastMatchedPatterns": [
+      "insight-1786309861584-ukqz",
+      "insight-1786309861584-lgp2",
+      "insight-1786309861584-d06u"
+    ]
+  },
+  "metrics": {
+    "edits": 0,
+    "commands": 0,
+    "tasks": 0,
+    "errors": 0
+  },
+  "updatedAt": "2026-08-10T21:49:20.128Z",
+  "restoredAt": "2026-08-10T21:49:53.250Z",
+  "endedAt": "2026-08-10T21:50:31.027Z",
+  "duration": 93351
+}

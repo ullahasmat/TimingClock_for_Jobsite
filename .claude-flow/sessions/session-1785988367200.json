@@ -1,0 +1,23 @@
+{
+  "id": "session-1785988367200",
+  "startedAt": "2026-08-06T03:52:47.200Z",
+  "cwd": "/Users/pjasmat/timeclock",
+  "context": {
+    "lastMatchedPatterns": [
+      "insight-1785984205857-moq0",
+      "insight-1785738308254-joxf",
+      "insight-1785738308254-n1h0",
+      "insight-1785738308254-ra1m",
+      "mem-vscode-zdotdir-breaks-npm-----0"
+    ]
+  },
+  "metrics": {
+    "edits": 0,
+    "commands": 0,
+    "tasks": 0,
+    "errors": 0
+  },
+  "updatedAt": "2026-08-06T04:34:31.897Z",
+  "endedAt": "2026-08-06T04:42:10.661Z",
+  "duration": 2963462
+}

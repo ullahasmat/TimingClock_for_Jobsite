@@ -1,0 +1,2288 @@
+[
+  {
+    "timestamp": 1785738308257,
+    "nodes": 4,
+    "edges": 3,
+    "pageRankSum": 1,
+    "confidences": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.5,
+        "pageRank": 0.43493513849965726,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.5,
+        "pageRank": 0.23510001253794233,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.5,
+        "pageRank": 0.16498242448120026,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.5,
+        "pageRank": 0.16498242448120026,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1785738343230,
+    "nodes": 4,
+    "edges": 3,
+    "pageRankSum": 1,
+    "confidences": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.5,
+        "pageRank": 0.43493513849965726,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.5,
+        "pageRank": 0.23510001253794233,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.5,
+        "pageRank": 0.16498242448120026,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.5,
+        "pageRank": 0.16498242448120026,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1785984205859,
+    "nodes": 5,
+    "edges": 6,
+    "pageRankSum": 1.0000000000000002,
+    "confidences": [
+      0.49,
+      0.49,
+      0.49,
+      0.49,
+      0.5
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.5,
+        "pageRank": 0.39824362344420194,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.49,
+        "pageRank": 0.21526686907457687,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.49,
+        "pageRank": 0.15106444983988296,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.49,
+        "pageRank": 0.11771252882066918,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.49,
+        "pageRank": 0.11771252882066918,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1785991330660,
+    "nodes": 5,
+    "edges": 6,
+    "pageRankSum": 1.0000000000000002,
+    "confidences": [
+      0.53,
+      0.53,
+      0.49,
+      0.49,
+      0.5
+    ],
+    "accessCounts": [
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.5,
+        "pageRank": 0.39824362344420194,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.49,
+        "pageRank": 0.21526686907457687,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.49,
+        "pageRank": 0.15106444983988296,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.53,
+        "pageRank": 0.11771252882066918,
+        "accessCount": 1
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.53,
+        "pageRank": 0.11771252882066918,
+        "accessCount": 1
+      }
+    ]
+  },
+  {
+    "timestamp": 1786251340259,
+    "nodes": 5,
+    "edges": 6,
+    "pageRankSum": 1.0000000000000002,
+    "confidences": [
+      0.47,
+      0.475,
+      0.475,
+      0.475,
+      0.485
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.485,
+        "pageRank": 0.39824362344420194,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.475,
+        "pageRank": 0.21526686907457687,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.475,
+        "pageRank": 0.15106444983988296,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.475,
+        "pageRank": 0.11771252882066918,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.47,
+        "pageRank": 0.11771252882066918,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786251560727,
+    "nodes": 5,
+    "edges": 6,
+    "pageRankSum": 1.0000000000000002,
+    "confidences": [
+      0.47,
+      0.475,
+      0.475,
+      0.475,
+      0.485
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.485,
+        "pageRank": 0.39824362344420194,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.475,
+        "pageRank": 0.21526686907457687,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.475,
+        "pageRank": 0.15106444983988296,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.475,
+        "pageRank": 0.11771252882066918,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.47,
+        "pageRank": 0.11771252882066918,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786304746039,
+    "nodes": 5,
+    "edges": 6,
+    "pageRankSum": 1.0000000000000002,
+    "confidences": [
+      0.47,
+      0.47,
+      0.47,
+      0.47,
+      0.485
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.485,
+        "pageRank": 0.39824362344420194,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.47,
+        "pageRank": 0.21526686907457687,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.47,
+        "pageRank": 0.15106444983988296,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.47,
+        "pageRank": 0.11771252882066918,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.47,
+        "pageRank": 0.11771252882066918,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786305635719,
+    "nodes": 5,
+    "edges": 6,
+    "pageRankSum": 1.0000000000000002,
+    "confidences": [
+      0.47,
+      0.47,
+      0.47,
+      0.47,
+      0.485
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.485,
+        "pageRank": 0.39824362344420194,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.47,
+        "pageRank": 0.21526686907457687,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.47,
+        "pageRank": 0.15106444983988296,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.47,
+        "pageRank": 0.11771252882066918,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.47,
+        "pageRank": 0.11771252882066918,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786309861594,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.8300000000000003,
+      0.8100000000000003,
+      0.8500000000000003,
+      0.8500000000000003,
+      0.8500000000000003,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "accessCounts": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.8500000000000003,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 7
+      },
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.5,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.8500000000000003,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 7
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.8500000000000003,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 7
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.8300000000000003,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 7
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.8100000000000003,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 7
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.5,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.5,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786397840625,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.46499999999999997,
+      0.46499999999999997,
+      0.46499999999999997,
+      0.46499999999999997,
+      0.48,
+      0.495,
+      0.495,
+      0.495
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.495,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.495,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.495,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.48,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786398405696,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.46499999999999997,
+      0.46499999999999997,
+      0.46499999999999997,
+      0.46499999999999997,
+      0.48,
+      0.495,
+      0.495,
+      0.495
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.495,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.495,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.495,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.48,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786398436357,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.42999999999999994,
+      0.42999999999999994,
+      0.42999999999999994,
+      0.42999999999999994,
+      0.45999999999999996,
+      0.49,
+      0.49,
+      0.49
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.49,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.49,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.49,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.45999999999999996,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.42999999999999994,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.42999999999999994,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.42999999999999994,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.42999999999999994,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786398631024,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.46499999999999997,
+      0.46499999999999997,
+      0.46499999999999997,
+      0.46499999999999997,
+      0.48,
+      0.495,
+      0.495,
+      0.495
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.495,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.495,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.495,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.48,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786398645988,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.42999999999999994,
+      0.42999999999999994,
+      0.42999999999999994,
+      0.42999999999999994,
+      0.45999999999999996,
+      0.49,
+      0.49,
+      0.49
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.49,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.49,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.49,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.45999999999999996,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.42999999999999994,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.42999999999999994,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.42999999999999994,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.42999999999999994,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786398774750,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.3949999999999999,
+      0.3949999999999999,
+      0.3949999999999999,
+      0.3949999999999999,
+      0.43999999999999995,
+      0.485,
+      0.485,
+      0.485
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.485,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.485,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.485,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.43999999999999995,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.3949999999999999,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.3949999999999999,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.3949999999999999,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.3949999999999999,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786400376908,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.3599999999999999,
+      0.3599999999999999,
+      0.3599999999999999,
+      0.3599999999999999,
+      0.41999999999999993,
+      0.48,
+      0.48,
+      0.48
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.48,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.48,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.48,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.41999999999999993,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.3599999999999999,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.3599999999999999,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.3599999999999999,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.3599999999999999,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786421003912,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.46499999999999997,
+      0.46499999999999997,
+      0.46499999999999997,
+      0.46499999999999997,
+      0.475,
+      0.495,
+      0.495,
+      0.495
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.495,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.495,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.495,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.475,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786644298141,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.45,
+      0.45,
+      0.45,
+      0.45,
+      0.46499999999999997,
+      0.485,
+      0.485,
+      0.485
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.485,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.485,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.485,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.45,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.45,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.45,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.45,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786660901110,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.45,
+      0.45,
+      0.45,
+      0.45,
+      0.46499999999999997,
+      0.48,
+      0.48,
+      0.48
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.48,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.48,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.48,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.45,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.45,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.45,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.45,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786664613010,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.45,
+      0.45,
+      0.45,
+      0.45,
+      0.46499999999999997,
+      0.48,
+      0.48,
+      0.48
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.48,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.48,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.48,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.45,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.45,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.45,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.45,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786728603547,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.445,
+      0.445,
+      0.445,
+      0.445,
+      0.46,
+      0.48,
+      0.48,
+      0.48
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.48,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.48,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.48,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.46,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.445,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.445,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.445,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.445,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786778589878,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.44,
+      0.44,
+      0.44,
+      0.44,
+      0.455,
+      0.475,
+      0.475,
+      0.475
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.475,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.475,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.475,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.455,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.44,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.44,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.44,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.44,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786801980193,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.44,
+      0.44,
+      0.44,
+      0.44,
+      0.455,
+      0.475,
+      0.475,
+      0.475
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.475,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.475,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.475,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.455,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.44,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.44,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.44,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.44,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786804469644,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.44,
+      0.44,
+      0.44,
+      0.44,
+      0.455,
+      0.475,
+      0.475,
+      0.475
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.475,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.475,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.475,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.455,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.44,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.44,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.44,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.44,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786974300869,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.43,
+      0.43,
+      0.43,
+      0.43,
+      0.445,
+      0.46499999999999997,
+      0.46499999999999997,
+      0.46499999999999997
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.445,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.43,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.43,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.43,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.43,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1786978400426,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.43,
+      0.43,
+      0.43,
+      0.43,
+      0.445,
+      0.46499999999999997,
+      0.46499999999999997,
+      0.46499999999999997
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.46499999999999997,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.445,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.43,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.43,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.43,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.43,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1787065971015,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.425,
+      0.425,
+      0.425,
+      0.425,
+      0.44,
+      0.46,
+      0.46,
+      0.46
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.46,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.46,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.46,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.44,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.425,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.425,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.425,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.425,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1787198813710,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.42,
+      0.42,
+      0.42,
+      0.42,
+      0.43,
+      0.45,
+      0.45,
+      0.45
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.45,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.45,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.45,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.43,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.42,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.42,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.42,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.42,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1787200057515,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.33999999999999997,
+      0.33999999999999997,
+      0.33999999999999997,
+      0.33999999999999997,
+      0.36,
+      0.4,
+      0.4,
+      0.4
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.4,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.4,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.4,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.36,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.33999999999999997,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.33999999999999997,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.33999999999999997,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.33999999999999997,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1787884711990,
+    "nodes": 8,
+    "edges": 21,
+    "pageRankSum": 1,
+    "confidences": [
+      0.38,
+      0.38,
+      0.38,
+      0.38,
+      0.395,
+      0.41000000000000003,
+      0.41000000000000003,
+      0.41000000000000003
+    ],
+    "accessCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "topPatterns": [
+      {
+        "id": "insight-1786309861584-ukqz",
+        "summary": "Frequently edited: Team.jsx (10x)",
+        "confidence": 0.41000000000000003,
+        "pageRank": 0.3297518293751979,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-lgp2",
+        "summary": "Frequently edited: PunchDetail.jsx (4x)",
+        "confidence": 0.41000000000000003,
+        "pageRank": 0.17824428244014395,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1786309861584-d06u",
+        "summary": "Frequently edited: HrDashboard.jsx (11x)",
+        "confidence": 0.41000000000000003,
+        "pageRank": 0.1250837311163983,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785984205857-moq0",
+        "summary": "Frequently edited: Timecard.jsx (4x)",
+        "confidence": 0.395,
+        "pageRank": 0.0974678494797846,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-joxf",
+        "summary": "Frequently edited: 0001_schema.sql (3x)",
+        "confidence": 0.38,
+        "pageRank": 0.08038585355184519,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-n1h0",
+        "summary": "Frequently edited: README.md (5x)",
+        "confidence": 0.38,
+        "pageRank": 0.0687058519914881,
+        "accessCount": 0
+      },
+      {
+        "id": "mem-vscode-zdotdir-breaks-npm-----0",
+        "summary": "---",
+        "confidence": 0.38,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      },
+      {
+        "id": "insight-1785738308254-ra1m",
+        "summary": "Frequently edited: Signup.jsx (9x)",
+        "confidence": 0.38,
+        "pageRank": 0.06018030102257095,
+        "accessCount": 0
+      }
+    ]
+  }
+]

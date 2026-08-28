@@ -127,3 +127,11 @@ export function fromDatetimeLocal(value) {
   if (!value) return null
   return new Date(value).toISOString()
 }
+
+// "2026-08-24" in local time — the key a week is stored under in pay_marks.
+// toISOString() would shift a Monday-midnight date back a day west of UTC.
+export function toDateKey(dateLike) {
+  const d = new Date(dateLike)
+  const pad = (n) => String(n).padStart(2, '0')
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`
+}

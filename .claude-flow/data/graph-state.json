@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": 1785732830514,
-  "nodeCount": 1,
+  "updatedAt": 1787886420311,
+  "nodeCount": 8,
   "nodes": {
     "mem-vscode-zdotdir-breaks-npm-----0": {
       "id": "mem-vscode-zdotdir-breaks-npm-----0",
@@ -9,10 +9,193 @@
       "confidence": 0.5,
       "accessCount": 0,
       "createdAt": 1785732830510
+    },
+    "insight-1785738308254-ra1m": {
+      "id": "insight-1785738308254-ra1m",
+      "category": "insights",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1785738308254
+    },
+    "insight-1785738308254-n1h0": {
+      "id": "insight-1785738308254-n1h0",
+      "category": "insights",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1785738308254
+    },
+    "insight-1785738308254-joxf": {
+      "id": "insight-1785738308254-joxf",
+      "category": "insights",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1785738308254
+    },
+    "insight-1785984205857-moq0": {
+      "id": "insight-1785984205857-moq0",
+      "category": "insights",
+      "confidence": 0.53,
+      "accessCount": 1,
+      "createdAt": 1785984205857
+    },
+    "insight-1786309861584-d06u": {
+      "id": "insight-1786309861584-d06u",
+      "category": "insights",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1786309861584
+    },
+    "insight-1786309861584-lgp2": {
+      "id": "insight-1786309861584-lgp2",
+      "category": "insights",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1786309861584
+    },
+    "insight-1786309861584-ukqz": {
+      "id": "insight-1786309861584-ukqz",
+      "category": "insights",
+      "confidence": 0.5,
+      "accessCount": 0,
+      "createdAt": 1786309861584
     }
   },
-  "edges": [],
+  "edges": [
+    {
+      "sourceId": "insight-1785738308254-ra1m",
+      "targetId": "insight-1785738308254-n1h0",
+      "type": "similar",
+      "weight": 0.7758620689655172
+    },
+    {
+      "sourceId": "insight-1785738308254-ra1m",
+      "targetId": "insight-1785738308254-joxf",
+      "type": "similar",
+      "weight": 0.6081081081081081
+    },
+    {
+      "sourceId": "insight-1785738308254-ra1m",
+      "targetId": "insight-1785984205857-moq0",
+      "type": "similar",
+      "weight": 0.8771929824561403
+    },
+    {
+      "sourceId": "insight-1785738308254-ra1m",
+      "targetId": "insight-1786309861584-d06u",
+      "type": "similar",
+      "weight": 0.7936507936507936
+    },
+    {
+      "sourceId": "insight-1785738308254-ra1m",
+      "targetId": "insight-1786309861584-lgp2",
+      "type": "similar",
+      "weight": 0.7936507936507936
+    },
+    {
+      "sourceId": "insight-1785738308254-ra1m",
+      "targetId": "insight-1786309861584-ukqz",
+      "type": "similar",
+      "weight": 0.8928571428571429
+    },
+    {
+      "sourceId": "insight-1785738308254-n1h0",
+      "targetId": "insight-1785738308254-joxf",
+      "type": "similar",
+      "weight": 0.6521739130434783
+    },
+    {
+      "sourceId": "insight-1785738308254-n1h0",
+      "targetId": "insight-1785984205857-moq0",
+      "type": "similar",
+      "weight": 0.7894736842105263
+    },
+    {
+      "sourceId": "insight-1785738308254-n1h0",
+      "targetId": "insight-1786309861584-d06u",
+      "type": "similar",
+      "weight": 0.7142857142857143
+    },
+    {
+      "sourceId": "insight-1785738308254-n1h0",
+      "targetId": "insight-1786309861584-lgp2",
+      "type": "similar",
+      "weight": 0.7142857142857143
+    },
+    {
+      "sourceId": "insight-1785738308254-n1h0",
+      "targetId": "insight-1786309861584-ukqz",
+      "type": "similar",
+      "weight": 0.8035714285714286
+    },
+    {
+      "sourceId": "insight-1785738308254-joxf",
+      "targetId": "insight-1785984205857-moq0",
+      "type": "similar",
+      "weight": 0.6164383561643836
+    },
+    {
+      "sourceId": "insight-1785738308254-joxf",
+      "targetId": "insight-1786309861584-d06u",
+      "type": "similar",
+      "weight": 0.569620253164557
+    },
+    {
+      "sourceId": "insight-1785738308254-joxf",
+      "targetId": "insight-1786309861584-lgp2",
+      "type": "similar",
+      "weight": 0.569620253164557
+    },
+    {
+      "sourceId": "insight-1785738308254-joxf",
+      "targetId": "insight-1786309861584-ukqz",
+      "type": "similar",
+      "weight": 0.625
+    },
+    {
+      "sourceId": "insight-1785984205857-moq0",
+      "targetId": "insight-1786309861584-d06u",
+      "type": "similar",
+      "weight": 0.8360655737704918
+    },
+    {
+      "sourceId": "insight-1785984205857-moq0",
+      "targetId": "insight-1786309861584-lgp2",
+      "type": "similar",
+      "weight": 0.8064516129032258
+    },
+    {
+      "sourceId": "insight-1785984205857-moq0",
+      "targetId": "insight-1786309861584-ukqz",
+      "type": "similar",
+      "weight": 0.9090909090909091
+    },
+    {
+      "sourceId": "insight-1786309861584-d06u",
+      "targetId": "insight-1786309861584-lgp2",
+      "type": "similar",
+      "weight": 0.7352941176470589
+    },
+    {
+      "sourceId": "insight-1786309861584-d06u",
+      "targetId": "insight-1786309861584-ukqz",
+      "type": "similar",
+      "weight": 0.819672131147541
+    },
+    {
+      "sourceId": "insight-1786309861584-lgp2",
+      "targetId": "insight-1786309861584-ukqz",
+      "type": "similar",
+      "weight": 0.819672131147541
+    }
+  ],
   "pageRanks": {
-    "mem-vscode-zdotdir-breaks-npm-----0": 1
+    "mem-vscode-zdotdir-breaks-npm-----0": 0.06018030102257095,
+    "insight-1785738308254-ra1m": 0.06018030102257095,
+    "insight-1785738308254-n1h0": 0.0687058519914881,
+    "insight-1785738308254-joxf": 0.08038585355184519,
+    "insight-1785984205857-moq0": 0.0974678494797846,
+    "insight-1786309861584-d06u": 0.1250837311163983,
+    "insight-1786309861584-lgp2": 0.17824428244014395,
+    "insight-1786309861584-ukqz": 0.3297518293751979
   }
 }

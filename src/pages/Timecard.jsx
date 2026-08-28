@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import {
   IconAlertTriangle,
   IconChevronLeft,
+  IconCheck,
   IconChevronRight,
   IconEye,
   IconEyeOff,
@@ -23,6 +24,7 @@ import {
   minutesToHours,
   punchMinutes,
   startOfWeek,
+  toDateKey,
   weekdayIndex,
   WEEKDAY_LABELS,
 } from '../lib/time'
@@ -39,10 +41,12 @@ export default function Timecard() {
   const [punches, setPunches] = useState([])
   const [sites, setSites] = useState([])
   const [requests, setRequests] = useState([])
+  const [paidAt, setPaidAt] = useState(null) // when HR marked this week paid, or null
   const [formTarget, setFormTarget] = useState(null) // punch id, or 'new'
   const [loading, setLoading] = useState(true)
 
   const weekEnd = useMemo(() => addWeeks(weekStart, 1), [weekStart])
+  const weekKey = useMemo(() => toDateKey(weekStart), [weekStart])
   const isCurrentWeek = useMemo(
     () => weekStart.getTime() === startOfWeek().getTime(),
     [weekStart]
@@ -50,8 +54,12 @@ export default function Timecard() {
 
   const loadWeek = useCallback(async () => {
     if (!profile) return
-    const [{ data: punchRows, error: punchError }, { data: siteRows }, { data: requestRows }] =
-      await Promise.all([
+    const [
+      { data: punchRows, error: punchError },
+      { data: siteRows },
+      { data: requestRows },
+      { data: payMarkRows },
+    ] = await Promise.all([
         supabase
           .from('punches')
           .select('*')
@@ -66,12 +74,21 @@ export default function Timecard() {
           .eq('employee_id', profile.id)
           .order('created_at', { ascending: false })
           .limit(50),
-      ])
+      // The same row HR ticks on the weekly timesheet — one source of truth, so
+      // the two sides can't disagree about whether a week was paid.
+      supabase
+        .from('pay_marks')
+        .select('marked_at')
+        .eq('employee_id', profile.id)
+        .eq('week_start', weekKey)
+        .maybeSingle(),
+    ])
     if (punchError) console.error(punchError)
     setPunches(punchRows ?? [])
     setSites(siteRows ?? [])
     setRequests(requestRows ?? [])
-  }, [profile, weekStart, weekEnd])
+    setPaidAt(payMarkRows?.marked_at ?? null)
+  }, [profile, weekStart, weekEnd, weekKey])
 
   useEffect(() => {
     setLoading(true)
@@ -214,7 +231,19 @@ export default function Timecard() {
 
       <div className="card p-5">
         <div className="flex items-start justify-between gap-3">
-          <p className="text-xs font-medium uppercase tracking-wide text-gray-400">Pay</p>
+          <div className="flex items-center gap-2">
+            <p className="text-xs font-medium uppercase tracking-wide text-gray-400">Pay</p>
+            {paidAt ? (
+              <span className="flex items-center gap-1 rounded-full bg-accent-100 px-2 py-0.5 text-xs font-medium text-accent-800 dark:bg-accent-900/40 dark:text-accent-300">
+                <IconCheck size={12} />
+                Paid
+              </span>
+            ) : (
+              <span className="rounded-full bg-gray-100 px-2 py-0.5 text-xs font-medium text-gray-600 dark:bg-gray-800 dark:text-gray-300">
+                Not paid yet
+              </span>
+            )}
+          </div>
           <button
             type="button"
             onClick={() => setShowPay((prev) => !prev)}
@@ -250,6 +279,11 @@ export default function Timecard() {
             Estimate before taxes and deductions. Overtime is not multiplied here.
           </p>
         )}
+        <p className="mt-2 text-xs text-gray-500">
+          {paidAt
+            ? `HR marked this week paid on ${formatDateTime(paidAt)}.`
+            : 'HR has not marked this week paid.'}
+        </p>
       </div>
 
       {loading ? (

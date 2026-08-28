@@ -1,0 +1,14 @@
+{
+  "id": "session-1786396941775",
+  "startedAt": "2026-08-10T21:22:21.775Z",
+  "cwd": "/Users/pjasmat/timeclock",
+  "context": {},
+  "metrics": {
+    "edits": 0,
+    "commands": 0,
+    "tasks": 0,
+    "errors": 0
+  },
+  "endedAt": "2026-08-10T21:37:20.631Z",
+  "duration": 898862
+}

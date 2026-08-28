@@ -1,0 +1,179 @@
+{
+  "running": true,
+  "startedAt": "2026-08-28T02:38:16.994Z",
+  "workers": {
+    "map": {
+      "runCount": 27,
+      "successCount": 27,
+      "failureCount": 0,
+      "averageDurationMs": 43.77777777777778,
+      "lastRun": "2026-08-20T12:00:06.353Z",
+      "lastStartedAt": "2026-08-20T12:00:06.282Z",
+      "nextRun": "2026-08-28T02:38:16.994Z",
+      "isRunning": false
+    },
+    "audit": {
+      "runCount": 35,
+      "successCount": 35,
+      "failureCount": 0,
+      "averageDurationMs": 52.857142857142854,
+      "lastRun": "2026-08-20T12:00:06.406Z",
+      "lastStartedAt": "2026-08-20T12:00:06.399Z",
+      "nextRun": "2026-08-28T02:40:16.994Z",
+      "isRunning": false
+    },
+    "optimize": {
+      "runCount": 27,
+      "successCount": 27,
+      "failureCount": 0,
+      "averageDurationMs": 45.1111111111111,
+      "lastRun": "2026-08-20T12:00:06.377Z",
+      "lastStartedAt": "2026-08-20T12:00:06.370Z",
+      "nextRun": "2026-08-28T02:42:16.994Z",
+      "isRunning": false
+    },
+    "consolidate": {
+      "runCount": 15,
+      "successCount": 15,
+      "failureCount": 0,
+      "averageDurationMs": 43.733333333333334,
+      "lastRun": "2026-08-20T12:01:23.621Z",
+      "lastStartedAt": "2026-08-20T12:01:23.609Z",
+      "nextRun": "2026-08-28T02:44:16.995Z",
+      "isRunning": false
+    },
+    "testgaps": {
+      "runCount": 19,
+      "successCount": 19,
+      "failureCount": 0,
+      "averageDurationMs": 46.1578947368421,
+      "lastRun": "2026-08-20T12:00:06.392Z",
+      "lastStartedAt": "2026-08-20T12:00:06.383Z",
+      "nextRun": "2026-08-28T02:46:16.995Z",
+      "isRunning": false
+    },
+    "backup": {
+      "runCount": 1,
+      "successCount": 1,
+      "failureCount": 0,
+      "averageDurationMs": 55,
+      "lastRun": "2026-08-20T05:40:27.275Z",
+      "lastStartedAt": "2026-08-20T05:40:27.220Z",
+      "nextRun": "2026-08-28T02:48:16.995Z",
+      "isRunning": false
+    },
+    "harness": {
+      "runCount": 2,
+      "successCount": 2,
+      "failureCount": 0,
+      "averageDurationMs": 228,
+      "lastRun": "2026-08-20T12:00:06.365Z",
+      "lastStartedAt": "2026-08-20T12:00:06.080Z",
+      "nextRun": "2026-08-28T02:50:16.995Z",
+      "isRunning": false
+    },
+    "predict": {
+      "runCount": 0,
+      "successCount": 0,
+      "failureCount": 0,
+      "averageDurationMs": 0,
+      "isRunning": false
+    },
+    "document": {
+      "runCount": 0,
+      "successCount": 0,
+      "failureCount": 0,
+      "averageDurationMs": 0,
+      "isRunning": false
+    }
+  },
+  "config": {
+    "autoStart": false,
+    "logDir": "/Users/pjasmat/timeclock/.claude-flow/logs",
+    "stateFile": "/Users/pjasmat/timeclock/.claude-flow/daemon-state.json",
+    "maxConcurrent": 2,
+    "workerTimeoutMs": 960000,
+    "resourceThresholds": {
+      "maxCpuLoad": 6.4,
+      "minFreeMemoryPercent": 5
+    },
+    "ttlMs": 43200000,
+    "idleShutdownMs": 0,
+    "aiWorkersEnabled": false,
+    "workers": [
+      {
+        "type": "map",
+        "intervalMs": 900000,
+        "offsetMs": 0,
+        "priority": "normal",
+        "description": "Codebase mapping",
+        "enabled": true
+      },
+      {
+        "type": "audit",
+        "intervalMs": 600000,
+        "offsetMs": 120000,
+        "priority": "critical",
+        "description": "Security analysis",
+        "enabled": true
+      },
+      {
+        "type": "optimize",
+        "intervalMs": 900000,
+        "offsetMs": 240000,
+        "priority": "high",
+        "description": "Performance optimization",
+        "enabled": true
+      },
+      {
+        "type": "consolidate",
+        "intervalMs": 1800000,
+        "offsetMs": 360000,
+        "priority": "low",
+        "description": "Memory distillation (ADR-174)",
+        "enabled": true
+      },
+      {
+        "type": "testgaps",
+        "intervalMs": 1200000,
+        "offsetMs": 480000,
+        "priority": "normal",
+        "description": "Test coverage analysis",
+        "enabled": true
+      },
+      {
+        "type": "backup",
+        "intervalMs": 86400000,
+        "offsetMs": 600000,
+        "priority": "low",
+        "description": "Nightly memory DB backup (WAL-safe, rotated)",
+        "enabled": true
+      },
+      {
+        "type": "harness",
+        "intervalMs": 21600000,
+        "offsetMs": 720000,
+        "priority": "low",
+        "description": "Self-optimizing harness loop (opt-in RUFLO_HARNESS_LOOP, $0-default)",
+        "enabled": true
+      },
+      {
+        "type": "predict",
+        "intervalMs": 600000,
+        "offsetMs": 0,
+        "priority": "low",
+        "description": "Predictive preloading",
+        "enabled": false
+      },
+      {
+        "type": "document",
+        "intervalMs": 3600000,
+        "offsetMs": 0,
+        "priority": "low",
+        "description": "Auto-documentation",
+        "enabled": false
+      }
+    ]
+  },
+  "savedAt": "2026-08-28T02:38:16.995Z"
+}
